@@ -63,7 +63,7 @@
     margin-bottom: 8px;
   }
   li:last-child { margin-bottom: 0; }
-  a { color: #2E5CE0; }
+  a { color: #2E5CE0; word-break: break-word; }
   footer {
     text-align: center;
     color: var(--muted);
@@ -76,14 +76,14 @@
   <div class="wrap">
     <header class="page-header">
       <h1>Privacy Policy</h1>
-      <div class="updated">TodayStatus · Developed by Rudra Sukhadiya · Last updated: 11 October 2026</div>
+      <div class="updated">TodayStatus · Developed by Rudra Sukhadiya · Last updated: 10 December 2026</div>
     </header>
 
     <div class="card">
       <p>
         This Privacy Policy explains how TodayStatus, developed by Rudra Sukhadiya ("we", "our", "the app")
         collects, uses, and protects your information when you use the app.
-        Last updated: 11 October 2026.
+        Last updated: 10 December 2026.
       </p>
     </div>
 
@@ -91,7 +91,7 @@
       <h2>Information We Collect</h2>
       <ul>
         <li>Account information: your name, email address, and profile photo, which you provide when you sign up (including via Google Sign-In) or edit in your profile, along with a unique user ID that we assign to your account. Passwords are handled securely by our authentication provider and are never stored in plain text.</li>
-        <li>Device information: device model, OS version, and a device token used to deliver notifications (e.g. daily "Good Morning" / "Good Night" templates and festival reminders).</li>
+        <li>Device information: device model, OS version, a device token used to deliver notifications (e.g. daily "Good Morning" / "Good Night" templates and festival reminders), and your device's Advertising ID, which is used to show ads.</li>
         <li>Usage data: templates you view, download, or share, and general app interaction, used to improve content and performance.</li>
         <li>Purchase information: if you buy TodayStatus Premium, purchase details are processed by Google Play Billing and RevenueCat. We do not receive or store your card or payment details.</li>
         <li>Custom design requests: if you use our custom banner / poster service, any text, photos, or details you share with us through chat are used solely to create your design and are not sold or shared with third parties.</li>
@@ -105,11 +105,12 @@
       <h2>How We Use Your Information</h2>
       <ul>
         <li>To deliver daily status templates and notifications.</li>
-        <li>To create the personalised videos and custom designs you request.</li>
         <li>To manage your Premium membership and unlock paid features.</li>
         <li>To personalize content such as language and festival packs.</li>
         <li>To respond to support requests sent via Contact Us.</li>
         <li>To detect, prevent, and address technical issues or abuse.</li>
+        <li>To create the personalised videos and custom designs you request.</li>
+        <li>To show ads in the free version of the app and measure their performance.</li>
       </ul>
     </div>
 
@@ -151,16 +152,21 @@
         <li>Firebase – used to deliver push notifications and to support Google Sign-In.</li>
         <li>Google Sign-In – lets you log in with your Google account.</li>
         <li>YouTube – used to play news and horoscope videos inside the app, governed by Google's privacy policy.</li>
+        <li>Google AdMob – shows ads in the free version of the app and may collect your Advertising ID, approximate location, and usage data, as described in Google's privacy policy.</li>
       </ul>
     </div>
 
     <div class="card">
       <h2>Advertising &amp; Personalization</h2>
       <p>
-        TodayStatus does not currently show third-party ads. If we introduce
-        advertising in the future (for example, through Google AdMob), we
-        will update this Privacy Policy accordingly and request any consent
-        required by your region's law before personalized ads are shown.
+        The free version of TodayStatus shows ads through Google AdMob. To
+        show and measure ads, Google may collect your device's Advertising ID,
+        approximate location (based on IP address), app usage information, and
+        crash or diagnostic data. Ads may be personalized based on this
+        information. Premium members do not see ads. You can reset your
+        Advertising ID or opt out of personalized ads from your device
+        settings. Learn more about how Google uses this data:
+        <a href="https://policies.google.com/technologies/ads">https://policies.google.com/technologies/ads</a>
       </p>
     </div>
 
@@ -168,8 +174,9 @@
       <h2>Data Sharing</h2>
       <p>
         We do not sell your personal information. We only share data with
-        service providers (such as Supabase, Cloudflare, Render, RevenueCat, and Google) as
-        needed to operate the app, or when required by law.
+        service providers (such as Supabase, Cloudflare, Render, RevenueCat,
+        and Google, including Google AdMob for advertising) as needed to
+        operate the app and show ads, or when required by law.
       </p>
     </div>
 
@@ -196,6 +203,7 @@
       <h2>Your Choices</h2>
       <ul>
         <li>You can disable notifications from your device settings.</li>
+        <li>You can opt out of personalized ads or reset your Advertising ID from your device settings (Settings → Google → Ads, or Settings → Privacy → Ads, depending on your device). You can also upgrade to Premium to remove ads.</li>
         <li>You can edit your name and profile photo anytime from Edit Profile in the app.</li>
         <li>You can delete your account and all associated data at any time from inside the app: Settings → Delete Account. You can also delete it from our <a href="https://rudra221098.github.io/todaystatus-legal/Delete-Account.html">Delete Account page</a>, or request deletion by emailing <a href="mailto:todaystatusofficial@gmail.com">todaystatusofficial@gmail.com</a>, and we will process it within 30 days.</li>
       </ul>
